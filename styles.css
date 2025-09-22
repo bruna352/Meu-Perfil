@@ -1,0 +1,35 @@
+h1 {
+    color:rgb(0, 0, 0);
+    font-size:14px;
+    background-color: rgb(255, 0, 149);
+    border-bottom: 2px solid rgb(255, 84, 150);
+    text-align: center;
+    font-size: 25px;
+}
+
+body {
+    background-color: #ffffff; 
+    font-family: sans-serif;
+}
+  
+div {
+    background-color: rgb(255, 255, 255);
+  }
+  
+p {
+    background-color: rgb(255, 59, 167);
+  }
+
+p {
+    border: 2px solid rgb(255, 57, 186);
+    border-radius: 5px;
+
+}
+
+h2 {
+    border-left: 4px solid rgb(255, 0, 115);
+}
+
+
+
+  
